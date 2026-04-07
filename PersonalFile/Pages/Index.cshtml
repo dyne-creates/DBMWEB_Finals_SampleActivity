@@ -1,0 +1,18 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Personal Information";
+}
+
+<div class="container-lg p-3" style="background-color:antiquewhite">
+    <h2>@ViewData["Title"]</h2>
+    <hr />
+
+    <p><strong>Name: </strong>@Model.FullName</p>
+    <p><strong>Gender: </strong>@Model.Gender</p>
+    <p><strong>Age: </strong>@Model.Age</p>
+    <p><strong>Place Of Birth: </strong>@Model.PlaceOfBirth</p>
+    <p><strong>Hobbies: </strong>@Model.Hobbies</p>
+</div>
+
+

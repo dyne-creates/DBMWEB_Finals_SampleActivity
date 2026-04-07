@@ -1,0 +1,14 @@
+﻿@page
+@model PersonalFile.Pages.ContactModel
+@{
+    ViewData["Title"] = "Contact information";
+}
+
+<div class="container-lg p-3" style="background-color:aliceblue">
+    <h2>@ViewData["Title"]</h2>
+    <hr />
+
+    <p><strong>Email:</strong> @Model.ContactEmail</p>
+    <p><strong>Phone Number:</strong> @Model.PhoneNumber</p>
+    <p><strong>Address:</strong> @Model.Address</p>
+</div>

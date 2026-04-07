@@ -1,0 +1,21 @@
+﻿@page
+@model PersonalFile.Pages.AboutModel
+@{
+    ViewData["Title"] = "Educational Background";
+}
+<div class="container-lg p-3" style="background-color:aquamarine">
+    <h2>@ViewData["Title"]</h2>
+    <hr />
+
+    <div>
+        @for (int i = 0; i < Model.LevelTitle.Length; i++)
+        {
+            <h5>@Model.LevelTitle[i]</h5>
+            <ul>
+                <li><strong>School:</strong> @Model.SchoolAttended[i]</li>
+                <li><strong>Date:</strong> @Model.DateFinished[i]</li>
+            </ul>
+        }
+    </div>
+</div>
+
